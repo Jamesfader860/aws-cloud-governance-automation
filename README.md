@@ -91,9 +91,12 @@ Second, I built the Enforcement Script (enforce_compliance.py) to actually take 
 
 One practical engineering challenge I hit during development was a local Python package dependency conflict. The native awscli on my machine required a specific version of botocore, but the latest boto3 package pulled down a newer, incompatible version. I had to troubleshoot the environment, track down the exact overlapping version boundaries, and target-install a compatible matrix of boto3==1.42.17 and s3transfer==0.16.0 to restore full local environment balance and successfully run the code.
 
-📷 Evidence of Work
-Detection Phase
-This screenshot logs the automated runtime scanner catching the missing corporate metadata signatures on the violation target while certifying the baseline environment.
+## 📷 Evidence of Work
 
-Automated Isolation Phase
-This screenshot verifies the programmatic cutoff payload issuing a state-change instruction to the cloud compute plane, safely moving the flagged asset to a stopped runtime status.
+### Detection Phase
+![Detection Log Output](aws-compliance-audit-detection.png)
+*This screenshot logs the automated runtime scanner catching the missing corporate metadata signatures on the violation target while certifying the baseline environment.*
+
+### Automated Isolation Phase
+![Automated Cost Isolation Table](aws-automated-cost-enforcement.png)
+*This screenshot verifies the programmatic cutoff payload issuing a state-change instruction to the cloud compute plane, safely moving the flagged asset to a stopped runtime status.*
