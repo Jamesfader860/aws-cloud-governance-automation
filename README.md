@@ -51,6 +51,7 @@ This high-level system layout illustrates how code execution on the administrati
 │   │   └──────────────────────────────┘                             │   │
 │   └────────────────────────────────────────────────────────────────┘   │
 └────────────────────────────────────────────────────────────────────────┘
+```
 
 🛠️ Tech Stack & AWS Services Used
 Core Language: Python 3.13.2
